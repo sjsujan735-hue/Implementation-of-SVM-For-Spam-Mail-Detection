@@ -36,8 +36,8 @@ To write a program to implement the SVM For Spam Mail Detection.
 ```
 /*
 Program to implement the SVM For Spam Mail Detection..
-Developed by: Subhisha P
-RegisterNumber:  212225040431
+Developed by: Sujan S
+RegisterNumber:  212225220108
 */
 import chardet
 import pandas as pd
